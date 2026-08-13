@@ -244,6 +244,6 @@ music-recommender --data-dir data --user-id <user_id> --top-n 10
 
 The analysis uses the [Echo Nest Taste Profile subset](https://millionsongdataset.com/tasteprofile/) of the [Million Song Dataset](https://millionsongdataset.com/). The dataset is not included in this repository. Review the source terms before redistributing data or derived extracts.
 
-This project was completed by **Jannatul Nayeem** during an MIT Professional Education certificate program delivered in collaboration with Great Learning. This repository is an independent portfolio implementation. Course notebooks, rubrics, and reference solutions are not distributed.
+This project was completed during an MIT Professional Education certificate program delivered in collaboration with Great Learning (by me: **Jannatul Nayeem**). This repository is an independent portfolio implementation. Course notebooks, rubrics, and reference solutions are not distributed.
 
 No open-source license is granted at this time. Third-party data and course materials remain subject to their respective terms.
