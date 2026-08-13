@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title description">
+  <title id="title">Music Recommendation System</title>
+  <desc id="description">Portfolio project summary with the dataset size and best ranking results.</desc>
+  <rect width="1200" height="420" rx="24" fill="#0b1220"/>
+  <circle cx="1050" cy="72" r="180" fill="#172554"/>
+  <circle cx="1150" cy="18" r="126" fill="#1e3a8a"/>
+  <path d="M918 97v92.5c-12-6.7-30.4-5.8-44 3-16.1 10.4-21.8 28.8-12.7 41.2 9 12.4 29.5 14 45.6 3.7 11.6-7.5 17.8-19.3 17-29.9V131l96-24v64.5c-12-6.7-30.4-5.8-44 3-16.1 10.4-21.8 28.8-12.7 41.2 9 12.4 29.5 14 45.6 3.7 12.7-8.2 19-21.6 16.6-32.8V71L918 97Z" fill="#60a5fa" opacity="0.95"/>
+
+  <text x="64" y="66" fill="#93c5fd" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2.4">RECOMMENDER SYSTEMS · PORTFOLIO PROJECT</text>
+  <text x="64" y="132" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="48" font-weight="750">Music Recommendation System</text>
+  <text x="64" y="174" fill="#cbd5e1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22">Ranking the next song from implicit listening behavior</text>
+
+  <line x1="64" y1="218" x2="1136" y2="218" stroke="#334155" stroke-width="1"/>
+
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <text x="64" y="286" fill="#f8fafc" font-size="32" font-weight="750">117,876</text>
+    <text x="64" y="317" fill="#94a3b8" font-size="16">modeled interactions</text>
+
+    <text x="322" y="286" fill="#f8fafc" font-size="32" font-weight="750">3,155</text>
+    <text x="322" y="317" fill="#94a3b8" font-size="16">listeners</text>
+
+    <text x="546" y="286" fill="#f8fafc" font-size="32" font-weight="750">563</text>
+    <text x="546" y="317" fill="#94a3b8" font-size="16">songs</text>
+
+    <text x="758" y="286" fill="#60a5fa" font-size="32" font-weight="750">0.527</text>
+    <text x="758" y="317" fill="#94a3b8" font-size="16">best F1@30</text>
+
+    <text x="974" y="286" fill="#fbbf24" font-size="32" font-weight="750">0.728</text>
+    <text x="974" y="317" fill="#94a3b8" font-size="16">best Recall@30</text>
+  </g>
+
+  <text x="64" y="378" fill="#64748b" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15">Jannatul Nayeem · Python · pandas · scikit-learn · scikit-surprise</text>
+</svg>

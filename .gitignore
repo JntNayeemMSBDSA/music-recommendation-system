@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environments and notebooks
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Raw data is downloaded separately
+/count_data.csv
+/song_data.csv
+/data/*.csv
+!/data/README.md
+
+# Course-provided and original submission files remain local only
+/_private/
+/Music_Recommendation_System_Full_Code.ipynb
+/Music_Recommendation_System_Reference_Notebook_Low_Code.ipynb
+/final_submission_Music_Recommendation_System_Full_Code_Nayeem.html
+
+# Generated model artifacts
+/artifacts/
+*.joblib
+*.pkl
